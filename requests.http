@@ -1,0 +1,38 @@
+### GET all users
+GET http://localhost:5117/api/users
+Accept: application/json
+Authorization: Bearer my-secret-token
+
+### GET specific user
+GET http://localhost:5117/api/users/1
+Accept: application/json
+Authorization: Bearer my-secret-token
+
+### POST new user
+POST http://localhost:5117/api/users
+Content-Type: application/json
+Authorization: Bearer my-secret-token
+
+{
+  "name": "John",
+  "email": "john@email.com"
+}
+
+### PUT update existing user
+PUT http://localhost:5117/api/users/1
+Content-Type: application/json
+Authorization: Bearer my-secret-token
+
+{
+  "name": "John Smith",
+  "email": "johnsmith@email.com"
+}
+
+### DELETE remove user
+DELETE http://localhost:5117/api/users/1
+Authorization: Bearer my-secret-token
+
+### GET example invalid route
+GET http://localhost:5117/api/book/
+Accept: application/json
+Authorization: Bearer my-secret-token
